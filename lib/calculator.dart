@@ -4,7 +4,7 @@ int add(String numbers) {
   }
 
   //Split number by the comma into list
-  final parts = numbers.split(',');
+  final parts = numbers.split(RegExp('[,\n]'));
 
   //Convert to int and doing sum
   final values = parts.map(int.parse).toList();

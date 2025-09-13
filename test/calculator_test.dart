@@ -18,4 +18,8 @@ void main() {
     expect(add('1,2,3,4,5'), 15);
   });
 
+  test('supports newline as separator', () {
+    expect(add('1\n2,3'), 6);
+  });
+
 }
