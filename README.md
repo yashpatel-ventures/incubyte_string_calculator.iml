@@ -11,7 +11,7 @@ The goal is to demonstrate clean code practices, modular design, and an iterativ
 Implement a method with the following signature:
 
 ```dart
-int add(String numbers)
+int add(String numbers);
 ```
 
 ### Rules:
@@ -73,8 +73,7 @@ String _extractDelimiter(String input) {
     final newlineIndex = input.indexOf('\n');
     return RegExp.escape(input.substring(2, newlineIndex));
   }
-  return r'[,
-]';
+  return r'[,]';
 }
 
 // Extract numbers section
