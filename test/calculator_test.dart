@@ -22,4 +22,7 @@ void main() {
     expect(add('1\n2,3'), 6);
   });
 
+  test('supports custom delimiter syntax //;\\n', () {
+    expect(add('//;\n1;2'), 3);
+  });
 }
