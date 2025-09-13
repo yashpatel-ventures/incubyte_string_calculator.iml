@@ -10,4 +10,8 @@ void main() {
     expect(add('1'), 1);
   });
 
+  test('two numbers comma separated', () {
+    expect(add('1,2'), 3);
+  });
+
 }
