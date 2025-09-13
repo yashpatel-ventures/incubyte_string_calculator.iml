@@ -14,4 +14,8 @@ void main() {
     expect(add('1,2'), 3);
   });
 
+  test('multiple comma separated numbers', () {
+    expect(add('1,2,3,4,5'), 15);
+  });
+
 }
